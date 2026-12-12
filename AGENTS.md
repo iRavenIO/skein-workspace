@@ -10,6 +10,7 @@ This folder holds four repositories side by side. Each is its own git repository
 | `Drivers/` | `iRavenIO/skein-drivers` | [Drivers/AGENTS.md](Drivers/AGENTS.md) | [Drivers/tasks/STATUS.md](Drivers/tasks/STATUS.md) |
 | `Steps/` | `iRavenIO/skein-steps` | [Steps/AGENTS.md](Steps/AGENTS.md) | [Steps/tasks/STATUS.md](Steps/tasks/STATUS.md) |
 | `Tools/` | `iRavenIO/skein-tools` | [Tools/AGENTS.md](Tools/AGENTS.md) | [Tools/tasks/STATUS.md](Tools/tasks/STATUS.md) |
+| `Hackerrank/` | `iRavenIO/skein-hackerrank` (private) | solutions; not part of the order of work | |
 
 The overview is [docs/architecture.md](docs/architecture.md). The versions and stages are in [STATUS.md](STATUS.md).
 
