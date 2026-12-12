@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Clone the three Skein repositories if they are missing, then run uv sync in each.
+# Clone the four Skein repositories if they are missing, then run uv sync in each.
 set -euo pipefail
 cd "$(dirname "$0")"
 
@@ -15,8 +15,9 @@ clone() {
 clone Core https://github.com/iRavenIO/Skein.git
 clone Drivers https://github.com/iRavenIO/skein-drivers.git
 clone Steps https://github.com/iRavenIO/skein-steps.git
+clone Tools https://github.com/iRavenIO/skein-tools.git
 
-for dir in Core Drivers Steps; do
+for dir in Core Drivers Steps Tools; do
   if [ -f "$dir/pyproject.toml" ]; then
     echo "== uv sync in $dir"
     (cd "$dir" && uv sync --all-extras)
